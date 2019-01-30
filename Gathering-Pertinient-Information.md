@@ -34,6 +34,12 @@
 | 4 | pot 10 k | 8 |
 | 5| wire stripper|55|
 |6| 1/22 wire packet|
- 
+ |7| LED 5 mm|20|
+|8|SG-90 Servo|170|
+|10|Jumper wire|60|
+|11|12 V 2A Adapter|200|
+|12|7805 IC|15|
+|13|All in one resistor box 1/4 W|35|
+
 
 
