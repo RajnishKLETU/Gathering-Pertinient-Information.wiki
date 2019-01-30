@@ -1,5 +1,5 @@
-   |   Product   |   Objective   |   Constraints     | Function   |   Additional   |
-   |-----|---|-----|--|--|
+  |   Product   |   Objective   |   Constraints     | Function   |   Additional   |
+  |-----|---|-----|--|--|
    |Paper cutting and rewinding machine | It has maximum efficency| It operates on more than 25 volts | It cuts and rewind the sheet automatically by using dc motor | It costs around 3000 rupees | 
 |Automatic paper cutting machine using Geneva Mechanism |  It must consumes less power and should cut the paper in less time |  It must consumes less power and should cut the paper in less time | it is small and portable machine works on principle of Geneva mechanism | This mechanism translates a continuous rotation into an intermittent rotary motion using an intermittent gear |
 | plc based paper cutting machine | it should provide full control over system using programming | It only runs by internal Geneva drives | It is fully automated system which uses electric sygnals from the end user to perform the tasks | It is more efficient than other paper cutting devices |
@@ -33,5 +33,12 @@
 | 3 | 2CH Relay module | 140 |
 | 4 | pot 10 k | 8 |
 | 5| wire stripper|55|
+|6|1/22 wire paper|35|
+|7| LED 5 mm|20|
+|8|SG-90 Servo|170|
+|10|Jumper wire|60|
+|11|12 V 2A Adapter|200|
+|12|7805 IC|15|
+|13|All in one resistor box 1/4 W|35|
 
 
