@@ -34,7 +34,6 @@
 | 4 | pot 10 k | 8 |
 | 5| wire stripper|55|
 |6| 1/22 wire packet|
-|7| LED 5 mm|
-|8| 
+ 
 
 
